@@ -11,9 +11,14 @@ Welcome to the SEC-335 wiki!
 - [Pentesting Tools: Web Proxies](https://github.com/Paiet/SEC-335/wiki/Pentesting-Tools:-Web-Proxies)
 - [Pentesting Tools: Remote Access](https://github.com/Paiet/SEC-335/wiki/Pentesting-Tools:-Remote-Access)
 - [Pentesting Tools: Networking](https://github.com/Paiet/SEC-335/wiki/Pentesting-Tools:-Networking)
-- 
-- 
-- 
-- 
-- 
-- 
+- [Nmap](https://github.com/Paiet/SEC-335/wiki/Penetration-Tool:-Nmap)
+- [Pentest Objectives](https://github.com/Paiet/SEC-335/wiki/Pentest-Objectives)
+
+## Penetration Testing Tools
+- [Network Vulnerabilities: Name Resolution](https://github.com/Paiet/SEC-335/wiki/Network-Vulnerabilities:-Name-Resolution)
+- [Network Vulnerabilities: SNMP, SMTP, and FTP](https://github.com/Paiet/SEC-335/wiki/Network-Vulnerabilities:-SNMP,-SMTP,-and-FTP)
+- [Network Vulnerabilities: Pass the Hash](https://github.com/Paiet/SEC-335/wiki/Network-Vulnerabilities:-Pass-the-Hash)
+- [Network Vulnerabilities: Man in the Middle](https://github.com/Paiet/SEC-335/wiki/Network-Vulnerabilities:-Man-in-the-Middle)
+- [Network Vulnerabilities: Denial of Service](https://github.com/Paiet/SEC-335/wiki/Network-Vulnerabilities:-Denial-of-Service)
+- [Network Vulnerabilities: NAC Bypass and VLAN Hopping](https://github.com/Paiet/SEC-335/wiki/Network-Vulnerabilities:-NAC-Bypass-and-VLAN-Hopping)
+- [App Vulnerabilities: SQL Injection Attacks](https://github.com/Paiet/SEC-335/wiki/App-Vulnerabilities:-SQL-Injection-Attacks)
