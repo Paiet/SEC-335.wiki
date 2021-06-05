@@ -74,6 +74,7 @@
     -   Bypass methods
         -   Look for dead zones in coverage
         -   Cover the sensor
+            -   See-thru insulation electrical tape
             -   Cardboard
             -   Styrofoam
         -   Cover yourself
