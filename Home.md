@@ -35,3 +35,4 @@ Welcome to the SEC-335 wiki!
 - [Vulnerability Mitigation Strategies](https://github.com/Paiet/SEC-335/wiki/Vulnerability-Mitigation-Strategies)
 
 -- dfty
+
