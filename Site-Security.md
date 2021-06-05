@@ -49,3 +49,32 @@
                 -   You may need to employ Fence Jumping and Lock Picking
                 -   Trespassing charges
                     -   Get out of jail free card
+-   Lock picking/bypass
+    -   DEMO: Lock picking
+    -   Bypass
+        -   Biometric, access card, keypad
+        -   May just need to be destroyed or bypassed with Piggybacking/Tailgating
+            -   Badge cloning
+                -   Copying an RFID badge info
+                -   RFID writers can be purchased for little money
+                    -   https://tinyurl.com/ybva4wxj (Ebay)
+                -   Older RFID tech
+                    -   125kHz EM4100 protocol
+                        -   No encryption
+                -   Newer RFID tech
+                    -   Higher frequency rates
+                    -   Supports encryption
+                -   Both can be cloned
+                    -   Mobile device with NFC enabled
+                    -   Cloning App
+                        -   Default encryption keys
+-   Egress sensor
+    -   Motion
+    -   Infrared
+    -   Bypass methods
+        -   Look for dead zones in coverage
+        -   Cover the sensor
+            -   Cardboard
+            -   Styrofoam
+        -   Cover yourself
+        -   Infrared laser pointer
