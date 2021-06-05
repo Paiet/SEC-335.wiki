@@ -25,8 +25,6 @@
 App Vulnerabilities: Injection Attacks Pt.2
 -------------------------------------------
 
-*Key Concept: Exploit application-based vulnerabilities*
-
 -   Blind
     -   Boolean
         -   Try passing a TRUE statement (`' or 1=1 --`)
