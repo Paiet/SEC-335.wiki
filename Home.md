@@ -33,6 +33,3 @@ Welcome to the SEC-335 wiki!
 ## Reporting and Communication
 - [Reports](https://github.com/Paiet/SEC-335/wiki/Reports)
 - [Vulnerability Mitigation Strategies](https://github.com/Paiet/SEC-335/wiki/Vulnerability-Mitigation-Strategies)
-
--- dfty
-
