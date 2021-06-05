@@ -22,3 +22,16 @@ Welcome to the SEC-335 wiki!
 - [Network Vulnerabilities: Denial of Service](https://github.com/Paiet/SEC-335/wiki/Network-Vulnerabilities:-Denial-of-Service)
 - [Network Vulnerabilities: NAC Bypass and VLAN Hopping](https://github.com/Paiet/SEC-335/wiki/Network-Vulnerabilities:-NAC-Bypass-and-VLAN-Hopping)
 - [App Vulnerabilities: SQL Injection Attacks](https://github.com/Paiet/SEC-335/wiki/App-Vulnerabilities:-SQL-Injection-Attacks)
+- [App Vulnerabilities: File Inclusions](https://github.com/Paiet/SEC-335/wiki/App-Vulnerabilities:-File-Inclusions)
+- [App Vulnerabilities: XSS, CSRF, and Clickjacking](https://github.com/Paiet/SEC-335/wiki/App-Vulnerabilities:-XSS,-CSRF,-and-Clickjacking)
+- [App Vulnerabilities: Authentication and Authorization](https://github.com/Paiet/SEC-335/wiki/App-Vulnerabilities:-Authentication-and-Authorization)
+- [A Whole lot of Host Based Vulnerabilities!](https://github.com/Paiet/SEC-335/wiki/A-Whole-lot-of-Host-Based-Vulnerabilities!)
+
+- [Site Security](https://github.com/Paiet/SEC-335/wiki/Site-Security)
+
+- [Post Exploitation](https://github.com/Paiet/SEC-335/wiki/Post-Exploitation)
+
+## Reporting and Communication
+- [Reports](https://github.com/Paiet/SEC-335/wiki/Reports)
+- [Vulnerability Mitigation Strategies](https://github.com/Paiet/SEC-335/wiki/Vulnerability-Mitigation-Strategies)
+- 
