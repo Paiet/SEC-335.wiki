@@ -102,3 +102,82 @@ Host-Based Vulnerabilities Pt.2
                     -   POODLE
                     -   KRACK
                     -   Dirty COW
+
+Host-Based Vulnerabilities Pt.3
+-------------------------------
+
+*Key Concept: Exploit host-based vulnerabilities*
+
+-   Windows security profile
+    -   Written in C
+        -   No built-in bounds checking
+            -   Can lead to
+                -   Arbitrary Code Execution
+                -   Privilege Escalation
+                -   Buffer Overflow
+    -   Closed source software
+        -   Fewer eyes looking for and fixing security vulnerabilities
+    -   Large code base
+        -   New vulnerabilities will be discovered long after release
+    -   Patches
+        -   Not everything gets patched
+        -   Old vulnerabilities may stick around for some time
+    -   Servers vs Workstations
+        -   Servers = more network vulnerabilities
+        -   Workstations = more application vulnerabilities
+    -   Common vulns
+        -   RCE
+        -   Buffer Overflow
+        -   DoS
+        -   Memory corruption
+        -   Priv Esc
+        -   Info disclosure
+        -   Security Bypass
+            -   Software weakness that allows for bypass of security
+        -   XSS/CSRF
+        -   Dir Traversal
+-   Windows-specific priv esc
+    -   Creds/Passwords
+        -   Cpassword attack
+            -   cPassword value found in the SYSVOL share of AD Domain Controller
+                -   Version -le Server 2008
+                    -   \Domain\sysvol\ID\Machine\Preferences\Groups\Groups.xml
+                        -   Use gp3finder.exe to crack cPassword value
+                            -   `gp3finder.exe -D <cPassword value>`
+                        -   More Info: https://pentestlab.blog/tag/cpassword/
+        -   Clear text credentials in LDAP
+        -   Kerberoasting
+            -   Allows users to request encrypted versions of Service Account passwords
+                -   This is not a patchable exploit
+                -   It's how Kerberos works
+            -   Once you have the RC4_HMAC_MD5 encrypted password (mimikatz)
+                -   Exfil the hash and crack at your leisure
+            -   Powersploit
+                -   `Invoke-Kerberoast`
+        -   Credentials in LSASS
+            -   pwdump
+            -   fgdump
+            -   mimikatz
+        -   SAM Database
+            -   Offline
+            -   Online
+    -   Unattended installation
+        -   Hard-coded creds
+            -   Steal them
+            -   Modify them
+        -   Sample
+            -   https://tinyurl.com/y7x24sw2 (TechNet)
+    -   DLL hijacking
+        -   Windows looks for DLLs in specific locations in a specific order
+        -   This is an attempt to exploit this function along with weak folder perms
+-   Unsecure file/folder permissions
+    -   Folder/File NTFS
+        -   Default permissions
+            -   Users = Read and Execute
+    -   Share
+        -   Default permissions
+            -   Everyone = Read and Execute
+-   Keylogger
+    -   Software and hardware
+-   Scheduled Tasks
+-   Kernel Exploits
