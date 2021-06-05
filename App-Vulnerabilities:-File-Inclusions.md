@@ -1,0 +1,24 @@
+-   File inclusion
+    -   What is file inclusion?
+        -   Calling on a file for info from a local or remote source
+    -   How do you test for it?
+        -   Vulnerability Scanners
+        -   Manual testing
+            -   Look for files being called by the web app
+                -   In the URL
+                    -   `file=file1.php&...`
+                    -   `file=http://victim.com/resource.php&...`
+    -   Remote
+        -   Calls a file from a remote server
+            -   Test by modifying URL to reach out to attack server for file
+                -   Payload = `/root/Tools/test`
+        -   We can redirect to Attack Server for malicious payload
+            -   DEMO: bWAPP File Inclusion (RFI)
+                -   Payload = `/root/Tools/netkat.php`
+    -   Local
+        -   Uses files from target's local server
+            -   Test by trying to read `/etc/passwd`
+                -   Sometimes you will need to try dir traversal
+                    -   Explain Directory Traversal
+                        -   Improper configuration
+                            -   `../../../../../../../../etc/passwd`
