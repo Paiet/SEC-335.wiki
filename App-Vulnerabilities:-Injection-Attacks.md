@@ -1,6 +1,3 @@
-App Vulnerabilities: Injection Attacks
---------------------------------------
-
 -   Injections
     -   Command
     -   Code
