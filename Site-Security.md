@@ -73,7 +73,7 @@
     -   Infrared
     -   Bypass methods
         -   Look for dead zones in coverage
-        -   Cover the sensor
+        -   Cover the sensor (make note of the sensors stand-off range)
             -   See-thru insulation electrical tape
             -   Cardboard
             -   Styrofoam
