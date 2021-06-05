@@ -31,7 +31,7 @@
             2.  Victim requests resource through DNS and DNS fails to locate. Tries LLMNR
             -   `net use \\server1\share1`
             1.  Probably seeing username/pass-hash at this point
-            -   If user enter's username/password, you WILL see that get captured
+            -   If user enters username/password, you WILL see that get captured
 -   SMB exploits
     -   Windows Server Message Block service
     -   Has many exploits available
