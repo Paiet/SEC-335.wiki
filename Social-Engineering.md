@@ -1,0 +1,31 @@
+-   Motivation techniques
+    -   Authority
+    -   Scarcity
+    -   Social proof
+    -   Urgency
+    -   Likeness
+    -   Fear
+-   Shoulder surfing
+-   USB key drop
+-   Phishing
+    -   Phishing
+        -   Using guile and deception through electronic communications to obtain sensitive info
+            -   Email
+            -   Text Messages
+            -   Fake Websites
+                -   DEMO: SETOOLKIT fake facebook login
+            -   Phone/VoIP
+    -   Spear phishing
+        -   Target specific groups/users
+            -   Targeted for various reasons
+    -   Whaling
+        -   Targeting of high-level officials
+            -   C-level officers
+        -   Attack tone and language is more official/executive
+            -   Customer feedback
+            -   Business authority
+            -   Legal document
+                -   Subpoena
+            -   Executive issue
+    -   SMS phishing
+    -   Voice phishing
