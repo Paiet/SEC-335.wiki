@@ -1,0 +1,104 @@
+-   Default account settings
+
+-   Sandbox escape
+
+    -   Sandbox = anything used to separate any computer process from other computer processes and/or the host
+        -   VM
+        -   Container
+        -   Browsers
+            -   Plugins
+        -   Mobile apps
+            -   Must ask for permission before accessing resources
+        -   PDFs/Documents
+            -   Macros
+        -   AV/AntiMalware
+            -   Quarantine
+                -   Email Attachments
+    -   Shell upgrade
+        -   Use apps with OS command capabilities
+            -   less
+                -   `!bash`
+            -   vim
+                -   `:!bash`
+        -   Upgrade your shell with supported programming language
+            -   `python -c 'import pty; pty.spawn("/bin/bash")'`
+            -   `perl ---e 'exec "/bin/bash";'`
+            -   `ruby: exec "/bin/bash"`
+    -   Evasion Techniques
+        -   Extended sleep: Malicious code sleeps until after AV analysis period ends
+        -   Root/Bootkits: Assumes control of OS functions to get around AV
+        -   Sandbox Detect: Malware scans to see if it's in sandboxed environment
+        -   Droppers: Non-malicious code that then downloads RAT
+        -   Logic Bomb: Malicious code isn't executed until triggered by X event
+-   Physical device security (Hardware Attacks)
+
+    -   Cold boot attack
+        -   Retrieving encryption keys from RAM
+            -   Sometimes freezing the RAM with canned air
+            -   Special Software is needed
+                -   MsRAMDump
+                -   BitUnlocker
+    -   JTAG debug
+        -   Common hardware interface used for communication between computers and hardware chips on the board of a device
+        -   Joint Test Access Group
+        -   Allows developers to test functionality easily
+        -   Found on just about every embedded device today
+        -   SHOW IMAGES OF ROUTER JTAG
+    -   Serial console
+        -   Used to access network equipment
+        -   Authentication may not be configured
+            -   Because physical access is required
+                -   How's your site security?
+
+Host-Based Vulnerabilities Pt.2
+-------------------------------
+
+-   OS vulnerabilities
+
+    -   Mac OS
+
+        -   Quite a few available exploits for MacOS
+            -   `searchsploit Apple`
+            -   Exploits for iOS and MacOS
+                -   Including...
+                    -   Arbitrary Code Execution
+                    -   DoS
+                    -   Persistent malware
+                        -   Mactans
+                    -   Bootkits
+                    -   RAT/C2
+                        -   MaControl Backdoor
+            -   Also attacks against iCloud
+                -   Phishing
+    -   Android
+
+        -   Side-loading apps is permissible and easy
+            -   Normal security vulnerabilities
+                -   Weak/No Creds
+                -   Theft
+                -   No encryption
+                -   No Malware Protection
+                -   Patches/Updates
+                -   Rooted
+            -   More specific
+                -   QuadRooter
+                    -   4 vulns
+                    -   Affects Qualcomm devices
+                    -   Priv esc to root
+                    -   CVE-2016-2503
+                    -   https://www.blackhat.com/docs/eu-16/materials/eu-16-Donenfeld-Stumping-The-Mobile-Chipset-wp.pdf
+                -   Stagefright MMS Flaw
+                    -   Priv esc and RCE through malicious video
+                    -   Metasploit module
+                        -   `exploit/android/browser/stagefright_mp4_tx3g_64bit`
+                    -   CVE-2015-3864
+                -   TowelRoot
+                    -   Quickly root old android
+                    -   v4.4(kitkat) and older
+                -   Janus
+                    -   Malicious DEX file in APK
+                    -   Doesn't change digital sig
+                -   Linux specific
+                    -   POODLE
+                    -   KRACK
+                    -   Dirty COW
