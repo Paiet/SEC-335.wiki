@@ -21,7 +21,7 @@
             -   `theharvester -d microsoft -l 20 -b all`
     -   Using Google
         -   search Google for info about target
-        -   *site:itpro.tv*
+        -   *site:Champlain.edu*
     -   Service Enumeration
         -   Banner Grabbing
             -   Telnet
