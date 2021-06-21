@@ -119,3 +119,34 @@
                     -   Booted into safe mode
     -   How to pass the hash
         -   `pth-winexe -U administrator%EMPTY-LM-HASH:HASH-FROM-FGDUMP //ip cmd`
+
+-   Password grabbing
+
+    -   Linux
+        -   You read/copy the /etc/shadow file
+    -   Windows
+        -   Encrypts the password hash file at startup, but loads it into memory for authenticating
+        -   Grab the hash from memory using
+            -   `pwdump` (dumps local file only)
+                -   `pwdump -o dumpfile.txt -u admin_user computer_name`
+                -   `pwdump -o dumpfile.txt -u administrator ADMINWRKSTATION`
+            -   `fgdump` (can also dump remote )
+                -   `fgdump.exe -h 127.0.0.1 -u admin_user`
+    -   Clear-text
+        -   Use wireshark to grab Telnet/FTP/etc.
+-   Passing the Hash
+
+    -   Hash value doesn't always need to be cracked
+    -   You can just pass the hash value as the password
+        -   Caveats
+            -   This works against NTLM authentication
+                -   Windows
+                -   Linux/Samba using NTLM
+            -   Any service using LM or NTLM(v1and2) for authentication is vulnerable
+                -   Look for SMB services/ports
+                -   Read SANS Institute white paper here>> http://tinyurl.com/zkzsmwd
+            -   A word on Windows 10
+                -   Win10 isn't vulnerable unless...
+                    -   Booted into safe mode
+    -   How to pass the hash
+        -   `pth-winexe -U administrator%EMPTY-LM-HASH:HASH-FROM-FGDUMP //ip cmd`
