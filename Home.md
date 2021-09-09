@@ -1,5 +1,8 @@
 Welcome to the SEC-335 wiki!
 
+## Class labs
+- [Week 1: Passive Reconnaissance](https://github.com/Paiet/SEC-335/wiki/Week-1:-Passive-Reconnaissance)
+
 ## Tools for Information Gathering and Vulnerability Identification
 - [Pentesting Tools: Use Cases](https://github.com/Paiet/SEC-335/wiki/Pentesting-Tools:-Use-Cases)
 - [Pentesting Tools: Scanners](https://github.com/Paiet/SEC-335/wiki/Pentesting-Tools:-Scanners)
