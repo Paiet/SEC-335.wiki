@@ -1,3 +1,22 @@
+## 9/12/2021
+
+Network Mapper, we call it Nmap, is a network and host discovery tool. It is one of the most widely used tools for various activities, such as:
+
+-   Discovering hosts, services, and ports
+-   Fingerprinting operating system
+-   Enumeration
+-   Discovering vulnerabilities on the local and remote host
+-   Find the IP address of a remote system
+
+Using Nmap, you can scan for targets in the following way:
+
+-   Scan for a single IP: nmap 192.168.0.1
+-   Scan for a host by using its name: nmap host1.sec335.com
+-   Scan an entire subnet: nmap sec335.com/24, nmap 192.168.0.0/24, nmap 192.168.0.*
+-   Scan for a range of IP addresses: nmap 192.168.0.1-10
+-   Scan for a range and a system outside the range: nmap 192.168.0.1, 1.10
+
+
 - SYN scan (`-sS`) vs. full connect scan (`-sT`)
 
 -   Look at the man page for nmap
