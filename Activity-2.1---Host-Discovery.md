@@ -1,4 +1,4 @@
-## 9/12/2021
+## 9/12/2021 - 9/22/2021
 
 Network Mapper, we call it Nmap, is a network and host discovery tool. It is one of the most widely used tools for various activities, such as:
 
