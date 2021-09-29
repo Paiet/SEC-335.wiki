@@ -3,6 +3,10 @@ Welcome to the SEC-335 wiki!
 ## Class labs:
 - [Week 1: Passive Reconnaissance](https://github.com/Paiet/SEC-335/wiki/Week-1:-Passive-Reconnaissance)
 
+## Footprinting and Recon
+- [Footprinting](https://github.com/Paiet/SEC-335/wiki/Footprinting)
+- [Footprinting and Recon Countermeasures](https://github.com/Paiet/SEC-335/wiki/Footprinting-and-Recon-Countermeasures)
+
 ## Network and Perimeter Hacking: Evading Firewalls, IDS, and Honeypots
 - [IDSs and IPSs](https://github.com/Paiet/SEC-335/wiki/IDS-and-IPS)
 - [Firewalls](https://github.com/Paiet/SEC-335/wiki/Firewalls)
