@@ -17,6 +17,8 @@ Welcome to the SEC-335 wiki!
 - [Nmap](https://github.com/Paiet/SEC-335/wiki/Penetration-Tool:-Nmap)
 - [Pentest Objectives](https://github.com/Paiet/SEC-335/wiki/Pentest-Objectives)
 
+## Network Enumeration
+
 ## Penetration Testing Tools
 - [Network Vulnerabilities: Name Resolution](https://github.com/Paiet/SEC-335/wiki/Network-Vulnerabilities:-Name-Resolution)
 - [Network Vulnerabilities: SNMP, SMTP, and FTP](https://github.com/Paiet/SEC-335/wiki/Network-Vulnerabilities:-SNMP,-SMTP,-and-FTP)
