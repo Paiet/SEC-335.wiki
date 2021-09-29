@@ -8,6 +8,13 @@ Welcome to the SEC-335 wiki!
 - [Firewalls](https://github.com/Paiet/SEC-335/wiki/Firewalls)
 - [Honeypots](https://github.com/Paiet/SEC-335/wiki/Honeypots)
 
+## Mobile Platform, IoT, and OT Hacking - IoT and OT Hacking
+- [OTs](https://github.com/Paiet/SEC-335/wiki/OTs)
+- [OT Attacks, Tools, and Countermeasures](https://github.com/Paiet/SEC-335/wiki/OT-Attacks,-Tools,-and-Countermeasures)
+- [IoT Basics](https://github.com/Paiet/SEC-335/wiki/IoT-Basics)
+- [IoT Threats and Vulnerabilities](https://github.com/Paiet/SEC-335/wiki/IoT-Threats-and-Vulnerabilities)
+- [IoT Attacks, Tools, and Countermeasures](https://github.com/Paiet/SEC-335/wiki/IoT-Attacks,-Tools,-and-Countermeasures)
+
 ## Tools for Information Gathering and Vulnerability Identification
 - [Pentesting Tools: Use Cases](https://github.com/Paiet/SEC-335/wiki/Pentesting-Tools:-Use-Cases)
 - [Pentesting Tools: Scanners](https://github.com/Paiet/SEC-335/wiki/Pentesting-Tools:-Scanners)
