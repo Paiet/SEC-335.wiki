@@ -1,6 +1,6 @@
 Welcome to the SEC-335 wiki!
 
-## Class labs
+## Class labs:
 - [Week 1: Passive Reconnaissance](https://github.com/Paiet/SEC-335/wiki/Week-1:-Passive-Reconnaissance)
 
 ## Network and Perimeter Hacking: Evading Firewalls, IDS, and Honeypots
