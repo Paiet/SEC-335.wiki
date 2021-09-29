@@ -3,6 +3,11 @@ Welcome to the SEC-335 wiki!
 ## Class labs
 - [Week 1: Passive Reconnaissance](https://github.com/Paiet/SEC-335/wiki/Week-1:-Passive-Reconnaissance)
 
+## Network and Perimeter Hacking: Evading Firewalls, IDS, and Honeypots
+- [IDSs and IPSs](https://github.com/Paiet/SEC-335/wiki/IDS-and-IPS)
+- [Firewalls](https://github.com/Paiet/SEC-335/wiki/Firewalls)
+- [Honeypots](https://github.com/Paiet/SEC-335/wiki/Honeypots)
+
 ## Tools for Information Gathering and Vulnerability Identification
 - [Pentesting Tools: Use Cases](https://github.com/Paiet/SEC-335/wiki/Pentesting-Tools:-Use-Cases)
 - [Pentesting Tools: Scanners](https://github.com/Paiet/SEC-335/wiki/Pentesting-Tools:-Scanners)
