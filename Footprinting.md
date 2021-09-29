@@ -41,5 +41,4 @@ Objectives:
         -   Social Engineering
         -   Sensitive Data Exposure
         -   System/Network Hacking
-
 ...
