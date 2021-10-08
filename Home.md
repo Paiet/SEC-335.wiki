@@ -1,7 +1,7 @@
 Welcome to the SEC-335 wiki!
 
 ## Class labs:
-- [Week 1: Passive Reconnaissance](https://github.com/Paiet/SEC-335/wiki/Week-1:-Passive-Reconnaissance)
+- [Week 01: Passive Reconnaissance](https://github.com/Paiet/SEC-335/wiki/Week-1:-Passive-Reconnaissance)
 - [Week 05: Password Cracking](https://github.com/Paiet/SEC-335/wiki/Week-05:-Password-Cracking)
 
 ## Footprinting and Recon
