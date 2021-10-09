@@ -1,0 +1,40 @@
+-   File Protocols
+    -   FTP 20/21
+    -   TFTP 69
+    -   SFTP 22
+    -   SMB 445
+-   Remote Connections
+    -   SSH 22
+    -   Telnet 23
+    -   RDP 3389
+-   Email
+    -   SMTP 25
+    -   POPv3 110
+    -   IMAP 143
+    -   SMTPS 587 (TLS)
+    -   IMAPS 993 (SSL)
+    -   POP3S 995 (SSL)
+-   Websites
+    -   HTTP 80
+    -   HTTPS 443
+-   SQL related
+    -   SQL Server 1433
+    -   SQLNet 1521
+    -   MySQL 3306
+-   Network Services
+    -   DHCP 67/68
+    -   DNS 53
+    -   NTP 123
+    -   SNMP 161/162
+    -   LDAP 389
+    -   LDAPS 636
+    -   Syslog 514
+    -   SIP 5060/50611
+-   IP protocol types
+    -   Internet Control Message Protocol (ICMP)
+    -   TCP
+    -   UDP
+    -   Generic Routing Encapsulation (GRE)
+    -   Internet Protocol Security (IPSec)
+        -   AH
+        -   ESP
