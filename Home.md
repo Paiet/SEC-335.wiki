@@ -7,6 +7,7 @@ Welcome to the SEC-335 wiki!
 ## Footprinting and Recon
 - [Footprinting](https://github.com/Paiet/SEC-335/wiki/Footprinting)
 - [Footprinting and Recon Countermeasures](https://github.com/Paiet/SEC-335/wiki/Footprinting-and-Recon-Countermeasures)
+- [Protocols and Ports](https://github.com/Paiet/SEC-335/wiki/Protocols-and-Ports)
 
 ## Network and Perimeter Hacking: Evading Firewalls, IDS, and Honeypots
 - [IDSs and IPSs](https://github.com/Paiet/SEC-335/wiki/IDS-and-IPS)
