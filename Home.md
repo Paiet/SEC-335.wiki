@@ -3,7 +3,6 @@ Welcome to the SEC-335 wiki!
 ## Class labs:
 - [Week 01: Passive Reconnaissance](https://github.com/Paiet/SEC-335/wiki/Week-1:-Passive-Reconnaissance)
 - [Week 05: Password Cracking](https://github.com/Paiet/SEC-335/wiki/Week-05:-Password-Cracking)
-  - [Nmap: ACK Scan for Firewalls](https://github.com/Paiet/SEC-335/wiki/Nmap:-ACK-Scan)
 
 ## Footprinting and Recon
 - [Footprinting](https://github.com/Paiet/SEC-335/wiki/Footprinting)
@@ -34,6 +33,7 @@ Welcome to the SEC-335 wiki!
 - [Pentesting Tools: Remote Access](https://github.com/Paiet/SEC-335/wiki/Pentesting-Tools:-Remote-Access)
 - [Pentesting Tools: Networking](https://github.com/Paiet/SEC-335/wiki/Pentesting-Tools:-Networking)
 - [Nmap](https://github.com/Paiet/SEC-335/wiki/Penetration-Tool:-Nmap)
+  - [Nmap: ACK Scan for Firewalls](https://github.com/Paiet/SEC-335/wiki/Nmap:-ACK-Scan)
 - [Pentest Objectives](https://github.com/Paiet/SEC-335/wiki/Pentest-Objectives)
 
 ## Network Enumeration
