@@ -1,15 +1,31 @@
 Objectives:
 -----------
-
--   Define Footprinting and Footprinting types and describe its objectives in the attack process
--   Explain types of information gathered during the Footprinting phase
--   Explore Footprinting as a Methodology
+-   Identify Live Hosts on a Network
+-   Perform Discovery Scans
+-   Perform Port Scanning
+-   Perform Stealth Scans
+-   Perform Packet Crafting
+-   Perform Fingerprinting
+-   Perform Service Probing
+-   Disable Ping Sweep
+-   Use Timing Templates
+-   Work with Nmap Output Parameters, such as oA, oN, oG, and oX
 
 * * * * *
 
+- You can use Nmap to scan networks:
+  -   Scan for a single IP: nmap 192.168.0.1
+  -   Scan for a host by using its name: nmap host1.sec335.local
+  -   Scan an entire subnet: nmap sec335.local/24, nmap 192.168.0.0/24, nmap 192.168.0.*
+  -   Scan for a range of IP addresses: nmap 192.168.0.1-10
+  -   Scan for a range and a system outside the range: nmap 192.168.0.1, 1.10
+
+- Nmap Paramaters:
+
+
 -   What is Footprinting?
     -   Passive
-        -   No direct interaction with target
+        -   No direct interaction with the target
             -   Kind of like 'eavesdropping' on a conversation
             -   Looking for freely available/public info
                 -   May get lucky and find unsecured sensitive info
