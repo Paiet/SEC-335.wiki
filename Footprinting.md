@@ -13,6 +13,23 @@ Objectives:
 
 * * * * *
 
+There are different ways to enumerate a Windows host. Using enumeration, you can discover information, such as:
+
+-   OS version
+-   Users
+-   Services
+-   Groups
+-   Privileges
+-   Shares
+-   Configuration Settings
+
+A Windows host can be enumerated using different methods. For example, you can enumerate a Windows host using:
+
+-   Built-in commands
+-   Nmap
+-   Rpcclient
+-   Metasploit Framework
+
 - You can use Nmap to scan networks:
   -   Scan for a single IP: nmap 192.168.0.1
   -   Scan for a host by using its name: nmap host1.sec335.local
