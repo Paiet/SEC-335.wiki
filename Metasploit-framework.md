@@ -1,7 +1,7 @@
 ## To open up msf console type 'msf' in the search field for kali or in a terminal window
 
-## using a particular exploit
-search for a potential exploits using 'search' and the name of an potentially exploitable servic3es
+## Using a particular exploit
+- search for a potential exploits using 'search' and the name of an potentially exploitable servic3es
 Such as: 'search smb' for smb exploits
 
 ## After you find and load you exploit you need to fill out the nessary option feilds
