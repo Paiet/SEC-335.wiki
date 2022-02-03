@@ -8,7 +8,8 @@
         -   RST = not filtered
             -   Only works on RFC 793 compliant stacks
     -   `nmap -sA <targetIP>`
--   I understand there are some variations to this type of scan?
+
+-   There are some variations to this type of scan?
 
     -   TTL-based
         -   If TLL values are lower than 64
