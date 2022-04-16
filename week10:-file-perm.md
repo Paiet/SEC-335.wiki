@@ -1,1 +1,1 @@
-Week10:filesperm
+One of the main things I had an issue with was finding the login for the Gandalf account on my own. I wasn't able to do so. I had to rely on hint 1. I assume this might be an issue with rsmangler or perhaps the medusa command I was running. However, I would still be curious to find out why I couldn't figure out the password. Without Hint 1, I would have been lost. Besides that, the lab didn't give me too much trouble.
